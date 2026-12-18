@@ -1,4 +1,4 @@
-import { type ModuleInterface, ModuleType } from '@creit.tech/stellar-wallets-kit';
+import type { ModuleInterface, ModuleType } from '@creit.tech/stellar-wallets-kit';
 import { MetaMaskStellarAdapter } from './adapter.js';
 import { metamaskIcon } from './icon.js';
 import { AdapterErrorCode } from './types.js';
@@ -30,7 +30,8 @@ export const METAMASK_ID = 'metamask';
  * });
  */
 export class MetaMaskModule implements ModuleInterface {
-  readonly moduleType = ModuleType.HOT_WALLET;
+  // The kit imports this module, so keep the dependency on its enum type-only.
+  readonly moduleType = 'HOT_WALLET' as ModuleType.HOT_WALLET;
   readonly productId = METAMASK_ID;
   readonly productName = 'MetaMask';
   readonly productUrl = 'https://metamask.io';

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Allow apps to import the adapter without installing `@creit.tech/stellar-wallets-kit` at runtime
+
 ## [0.3.0]
 
 ### Fixed

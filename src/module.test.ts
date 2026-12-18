@@ -4,6 +4,9 @@ import { AdapterErrorCode, NETWORK_NAME, NETWORK_PASSPHRASE, Scope } from './typ
 
 const TEST_ADDRESS = 'GABC2DEFGHIJKLMNOPQRSTUVWXYZ234567ABCDEFGHIJKLMNOPQRSTUV';
 
+// Consumers can use the adapter without installing the kit under its old npm scope.
+vi.mock('@creit.tech/stellar-wallets-kit', () => ({}));
+
 // Mock the adapter that MetaMaskModule wraps
 const mockAdapter = {
   requestAccess: vi.fn(),
